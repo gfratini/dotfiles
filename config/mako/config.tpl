@@ -1,0 +1,22 @@
+anchor=top-right
+default-timeout=5000
+width=420
+outer-margin=20
+padding=10,15
+border-size=2
+max-icon-size=32
+font={{ font }} {{ font_size }}
+
+background-color=#{{ background }}
+text-color=#{{ foreground }}
+border-color=#{{ accent }}
+
+[mode=do-not-disturb]
+invisible=true
+
+[mode=do-not-disturb app-name=notify-send]
+invisible=false
+
+[urgency=critical]
+default-timeout=0
+layer=overlay

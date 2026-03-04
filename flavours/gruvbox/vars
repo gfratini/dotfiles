@@ -1,0 +1,27 @@
+#colors
+background   =282828
+foreground= ebdbb2
+
+accent = d65d0e # accent color
+
+hover_bg=504945
+hover_fg=8ec07c
+selected=689d6a
+
+error=cc241d
+warning=d79921
+info=458588
+success=98971a
+
+black=282828
+red=cc241d
+green=98971a
+yellow=d79921
+blue=458588
+purple=b16286
+cyan=689d6a
+white=ebdbb2
+
+# font
+font=Iosevka Nerd Font
+font_size=14px
