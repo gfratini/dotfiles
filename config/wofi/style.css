@@ -6,7 +6,7 @@
 
 * {
     font-family: '{{ font }}';
-    font-size: {{ font_size }};
+    font-size: {{ font_size }}px;
  }
 
  window {

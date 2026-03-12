@@ -8,7 +8,7 @@
 
 * {
   font-family: "{{ font }}, Material Design Icons";
-  font-size: {{ font_size }};
+  font-size: {{ font_size }}px;
 }
 
 #custom-openbracket,
@@ -59,8 +59,7 @@ button {
 
 
 #custom-arch,
-#custom-powerprofile,
-#custom-themeswitcher {
+#custom-powerprofile {
   padding-right: 10px;
   padding-left: 5px;
   font-size: 15px;
@@ -123,7 +122,6 @@ button {
 #battery,
 #cpu,
 #memory,
-#custom-clipboard,
 #custom-bluetooth,
 #custom-vpn,
 #network {

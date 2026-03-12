@@ -19,7 +19,7 @@ bindings = [
 
 [colors.primary]
 background = '#{{ background }}'
-foreground = '#{{ foregroung }}'
+foreground = '#{{ foreground }}'
 
 
 [colors.normal]

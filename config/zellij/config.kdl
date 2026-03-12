@@ -265,6 +265,9 @@ plugins {
     }
 }
 
+theme "{{ variant }}"
+default_swap_layout "big-compact"
+
 // Plugins to load in the background when a new session starts
 // eg. "file:/path/to/my-plugin.wasm"
 // eg. "https://example.com/my-plugin.wasm"
@@ -281,7 +284,6 @@ load_plugins {
 // Choose the theme that is specified in the themes section.
 // Default: default
 // 
-// theme "dracula"
  
 // Choose the base input mode of zellij.
 // Default: normal

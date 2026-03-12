@@ -1,0 +1,11 @@
+#!/bin/bash
+
+pushd ~/{{ dots_dir }}
+
+nvim
+
+./gen.sh
+pkill waybar --signal SIGUSR2
+
+popd
+

@@ -38,6 +38,8 @@ vim.api.nvim_create_autocmd('TextYankPost', {
 
 vim.keymap.set("n", "<leader>d", ":bd<CR>")
 vim.keymap.set("n", "-", ":Ex<CR>")
+vim.keymap.set("n", "gca", vim.lsp.buf.code_action)
+vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename)
 
 
 ----------------------------------------------
@@ -61,7 +63,7 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
-	install = { colorscheme = { "gruvbox" } },
+	install = { colorscheme = { "{{ theme }}" } },
 	checker = { enabled = true },
 	ui = {
 		border = "rounded",
@@ -70,7 +72,7 @@ require("lazy").setup({
 
 		{
 			"ellisonleao/gruvbox.nvim",
-			init = function()
+			config = function()
 				local p = require("gruvbox").palette
 				require("gruvbox").setup({
 					transparent_mode = true,
@@ -81,8 +83,6 @@ require("lazy").setup({
 						},
 					},
 				})
-
-				vim.cmd.colorscheme("gruvbox")
 			end
 		},
 
@@ -91,7 +91,7 @@ require("lazy").setup({
 			dependencies = { "nvim-tree/nvim-web-devicons" },
 			opts = {
 				options = {
-					theme = "gruvbox",
+					theme = "{{ theme }}",
 				},
 			},
 		},
@@ -285,7 +285,7 @@ require("lazy").setup({
 			---@type snacks.Config
 			opts = {
 				bigfile = { enabled = true },
-				dashboard = { enabled = true },
+				dashboard = { enabled = false },
 				explorer = { enabled = false },
 				indent = { enabled = true },
 				input = { enabled = true },
@@ -542,3 +542,8 @@ dap.configurations = {
 		},
 	},
 }
+
+-- post init
+
+
+vim.cmd.colorscheme("{{ theme }}")

@@ -1,12 +1,15 @@
-#colors
-background   =282828
-foreground= ebdbb2
+theme=gruvbox
+variant=gruvbox-dark
 
-accent = d65d0e # accent color
+background=282828
+foreground=ebdbb2
+
+accent=d65d0e
 
 hover_bg=504945
 hover_fg=8ec07c
-selected=689d6a
+# selected=689d6a
+selected=98971a
 
 error=cc241d
 warning=d79921
@@ -24,4 +27,4 @@ white=ebdbb2
 
 # font
 font=Iosevka Nerd Font
-font_size=14px
+font_size=14

@@ -5,7 +5,7 @@ outer-margin=20
 padding=10,15
 border-size=2
 max-icon-size=32
-font={{ font }} {{ font_size }}
+font={{ font }} {{ font_size }}px
 
 background-color=#{{ background }}
 text-color=#{{ foreground }}
