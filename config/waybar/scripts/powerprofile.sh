@@ -69,13 +69,13 @@ display_profile() {
   current=$(get_current_profile)
   case $current in
   "power-saver")
-    echo "󰾆" # Battery/efficiency icon
+    echo " 󰾆" # Battery/efficiency icon
     ;;
   "balanced")
-    echo "󰾅" # Balanced icon
+    echo " 󰾅" # Balanced icon
     ;;
   "performance")
-    echo "󰓅" # Performance/rocket icon
+    echo " 󰓅" # Performance/rocket icon
     ;;
   esac
 }

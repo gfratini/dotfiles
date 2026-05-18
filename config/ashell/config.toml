@@ -1,0 +1,17 @@
+[modules]
+left = [ "Workspaces", "MediaPlayer" ]
+center = [ "WindowTitle" ]
+right = [ [ "Tray", "Tempo", "Privacy", "Settings" ] ]
+
+[appearance]
+font_name = "{{ font }}"
+
+background_color = "#{{ background }}"
+primary_color = "#{{ accent }}"
+secondary_color = "#{{ hover_bg }}"
+success_color = "#{{ success }}"
+danger_color = "#{{ error }}"
+
+text_color = "#{{ foreground }}"
+
+workspace_colors = [ "#{{ accent }}" ]

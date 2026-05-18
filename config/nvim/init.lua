@@ -19,6 +19,7 @@ vim.o.smartcase = true
 vim.o.completeopt = "menuone,noinsert,preview"
 vim.o.winborder = "rounded"
 
+vim.g.no_plugin_maps = true
 
 ----------------------------------------------
 ---- AUTOCOMMANDS
@@ -101,17 +102,52 @@ require("lazy").setup({
 			opts = {},
 		},
 
+		-- Treesitter
 		{
 			"nvim-treesitter/nvim-treesitter",
+			lazy = false,
 			build = ":TSUpdate",
-			branch = "master",
-			main = 'nvim-treesitter.configs',
-			opts = {
-				auto_install = true,
-				highlight = {
-					enable = true
-				}
-			},
+			config = function()
+				local ts = require("nvim-treesitter")
+				ts.install({
+					"bash",
+					"css",
+					"c",
+					"cpp",
+					"go",
+					"helm",
+					"html",
+					"javascript",
+					"typescript",
+					"json",
+					"latex",
+					"lua",
+					"markdown",
+					"python",
+					"regex",
+					"scss",
+					"tsx",
+					"yaml",
+					"zig",
+					"zsh",
+				})
+
+				-- Automatically start treesitter for supported filetypes
+				vim.api.nvim_create_autocmd("FileType", {
+					callback = function(args)
+						local lang = vim.treesitter.language.get_lang(args.match) or args.match
+						local installed = require("nvim-treesitter").get_installed("parsers")
+						if vim.tbl_contains(installed, lang) then
+							vim.treesitter.start(args.buf)
+						elseif vim.tbl_contains(ts.get_available(), args.match) then
+							ts.install(args.match)
+							vim.treesitter.start(args.buf)
+						else
+							print("TS: no parser available for " .. args.match)
+						end
+					end,
+				})
+			end,
 		},
 
 		{

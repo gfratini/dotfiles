@@ -2,9 +2,10 @@
 padding = { x=5, y=5 }
 dynamic_padding = true
 decorations = "Buttonless"
-dynamic_title  = true
+dynamic_title  = false
 option_as_alt = "Both"
 opacity = 0.80
+blur = true
 
 
 [font]
